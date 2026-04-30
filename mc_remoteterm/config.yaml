@@ -1,0 +1,23 @@
+name: RemoteTerm for MeshCore
+version: "3.12.3"
+slug: mc_remoteterm
+description: Web UI + backend for MeshCore mesh radios (TCP transport).
+url: https://github.com/jkingsman/Remote-Terminal-for-MeshCore
+arch:
+  - amd64
+  - aarch64
+init: false
+ingress: true
+ingress_port: 8000
+panel_icon: mdi:radio-tower
+panel_title: MeshCore
+options:
+  meshcore_tcp_host: ""
+  meshcore_tcp_port: 5000
+  meshcore_disable_bots: false
+  log_level: INFO
+schema:
+  meshcore_tcp_host: "str?"
+  meshcore_tcp_port: "port?"
+  meshcore_disable_bots: bool
+  log_level: "list(DEBUG|INFO|WARNING|ERROR)"
