@@ -31,7 +31,7 @@ accessible via the Samba or SSH add-ons):
 
 ```text
 /addons/
-└── MCRemoteTeam/
+└── MCRemoteTerm/
     ├── repository.yaml
     └── mc_remoteterm/
         └── ...
