@@ -13,5 +13,5 @@ CMD ["/run.sh"]
 
 LABEL \
     io.hass.type="addon" \
-    io.hass.version="3.12.3" \
+    io.hass.version="3.17.1" \
     io.hass.arch="amd64|aarch64"
