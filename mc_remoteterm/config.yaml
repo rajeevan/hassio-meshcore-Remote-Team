@@ -1,5 +1,5 @@
 name: RemoteTerm for MeshCore
-version: "3.12.3"
+version: "3.17.1"
 slug: mc_remoteterm
 description: Web UI + backend for MeshCore mesh radios (TCP transport).
 url: https://github.com/jkingsman/Remote-Terminal-for-MeshCore
